@@ -1,40 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28 15:12",
+  "generated_at": "2026-11-29 14:31",
   "title": "新連載マンガ せどり判定 デイリーレポート",
   "summary": null,
-  "count": 476,
+  "count": 479,
   "buy_count": 0,
   "disclaimer": "※ 本レポートのスコアは過去のヒット要因に基づく確率的な期待値であり、アニメ化・映画化・転売益を保証するものではありません。コミックスのせどり・投資は自己責任で行ってください。",
   "items": [
-    {
-      "title": "灰宮先輩は怖くてかわいい",
-      "title_en": "Haimiya Is Scary Cute",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-11-06",
-      "new_author": false,
-      "scores": {
-        "virality": 77.0,
-        "adaptation": 73.2,
-        "resale": 64.7
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=93 / Reddit=92 / Trends=40",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
     {
       "title": "呪術廻戦≡",
       "title_en": "Jujutsu Kaisen Modulo",
@@ -44,17 +16,45 @@
       "volume1_date": "2025-09-08",
       "new_author": false,
       "scores": {
-        "virality": 73.4,
-        "adaptation": 75.0,
-        "resale": 64.7
+        "virality": 76.4,
+        "adaptation": 76.0,
+        "resale": 65.2
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=94 / Reddit=87 / Trends=11",
+        "バズ: X=94 / Reddit=87 / Trends=31",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 95（ダークファンタジー）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "灰宮先輩は怖くてかわいい",
+      "title_en": "Haimiya Is Scary Cute",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-11-06",
+      "new_author": false,
+      "scores": {
+        "virality": 75.7,
+        "adaptation": 72.7,
+        "resale": 64.5
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=93 / Reddit=92 / Trends=31",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -72,15 +72,15 @@
       "volume1_date": "2025-04-20",
       "new_author": false,
       "scores": {
-        "virality": 72.0,
-        "adaptation": 69.7,
-        "resale": 61.4
+        "virality": 70.0,
+        "adaptation": 69.0,
+        "resale": 61.1
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=89 / Reddit=80 / Trends=31",
+        "バズ: X=89 / Reddit=80 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -100,15 +100,43 @@
       "volume1_date": "2025-06-10",
       "new_author": false,
       "scores": {
-        "virality": 65.9,
-        "adaptation": 66.5,
-        "resale": 58.9
+        "virality": 66.6,
+        "adaptation": 66.8,
+        "resale": 59.0
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=83 / Reddit=73 / Trends=18",
+        "バズ: X=83 / Reddit=73 / Trends=22",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "アンタと幼なじみってだけでもイヤなのに！～絶交から始まるS級美少女との学園成り上がり生活～",
+      "title_en": "Anta to Osananajimitte dake demo Iyananoni!: Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-03-25",
+      "new_author": false,
+      "scores": {
+        "virality": 66.6,
+        "adaptation": 65.9,
+        "resale": 57.7
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=84 / Reddit=67 / Trends=26",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -129,7 +157,7 @@
       "new_author": false,
       "scores": {
         "virality": 64.4,
-        "adaptation": 64.4,
+        "adaptation": 64.5,
         "resale": 57.7
       },
       "recommendation": "WATCH",
@@ -148,62 +176,6 @@
       "sources_failed": []
     },
     {
-      "title": "アンタと幼なじみってだけでもイヤなのに！～絶交から始まるS級美少女との学園成り上がり生活～",
-      "title_en": "Anta to Osananajimitte dake demo Iyananoni!: Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-03-25",
-      "new_author": false,
-      "scores": {
-        "virality": 65.3,
-        "adaptation": 65.4,
-        "resale": 57.5
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=84 / Reddit=67 / Trends=18",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "ふたりバス",
-      "title_en": "Futari Bus",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-11-05",
-      "new_author": false,
-      "scores": {
-        "virality": 65.2,
-        "adaptation": 64.8,
-        "resale": 56.6
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=79 / Reddit=63 / Trends=37",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
       "title": "人生逆転 浮気され、えん罪を着せられた俺が、学園一の美少女に懐かれる",
       "title_en": "Jinsei Gyakuten: Uwakisare, Enzai wo Kiserareta Orega, Gakuenichi no Bishoujo ni Natsukareru",
       "author": null,
@@ -212,15 +184,15 @@
       "volume1_date": "2025-05-30",
       "new_author": false,
       "scores": {
-        "virality": 61.1,
-        "adaptation": 63.4,
-        "resale": 56.1
+        "virality": 64.4,
+        "adaptation": 64.6,
+        "resale": 56.7
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=82 / Reddit=64 / Trends=0",
+        "バズ: X=82 / Reddit=64 / Trends=22",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -240,17 +212,45 @@
       "volume1_date": "2025-12-06",
       "new_author": false,
       "scores": {
-        "virality": 61.2,
-        "adaptation": 62.9,
-        "resale": 55.3
+        "virality": 68.1,
+        "adaptation": 65.4,
+        "resale": 56.4
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=80 / Reddit=60 / Trends=11",
+        "バズ: X=80 / Reddit=60 / Trends=57",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "ふたりバス",
+      "title_en": "Futari Bus",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-11-05",
+      "new_author": false,
+      "scores": {
+        "virality": 63.0,
+        "adaptation": 64.0,
+        "resale": 56.3
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=79 / Reddit=63 / Trends=22",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -268,15 +268,15 @@
       "volume1_date": "2025-04-05",
       "new_author": false,
       "scores": {
-        "virality": 61.2,
-        "adaptation": 61.8,
-        "resale": 54.9
+        "virality": 58.6,
+        "adaptation": 60.8,
+        "resale": 54.4
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=79 / Reddit=60 / Trends=18",
+        "バズ: X=79 / Reddit=60 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
         "初版希少性: 45",
@@ -324,45 +324,17 @@
       "volume1_date": "2025-08-21",
       "new_author": false,
       "scores": {
-        "virality": 57.7,
-        "adaptation": 60.4,
-        "resale": 52.8
+        "virality": 56.0,
+        "adaptation": 59.8,
+        "resale": 52.6
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=76 / Reddit=51 / Trends=11",
+        "バズ: X=76 / Reddit=51 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "魔力枯れのダークエルフ",
-      "title_en": "The Journey of a Dark Elf with Fading Powers",
-      "author": null,
-      "platform": "不明",
-      "genre": "異世界",
-      "volume1_date": "2025-08-22",
-      "new_author": false,
-      "scores": {
-        "virality": 57.6,
-        "adaptation": 60.3,
-        "resale": 52.8
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=75 / Reddit=51 / Trends=11",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -400,23 +372,23 @@
       "sources_failed": []
     },
     {
-      "title": "保知矢さんはあまりある",
-      "title_en": "Hochiya-san wa Amariaru",
+      "title": "黒髪清楚の冷酷美少女を助けたら、俺と二人きりの時だけデレるようになった件",
+      "title_en": "Kurokami Seiso no Reikoku Bishoujo wo Tasuketara, Ore to Futarikiri no Toki Dake Dereru You ni Natta Ken",
       "author": null,
       "platform": "不明",
       "genre": "ラブコメ",
-      "volume1_date": "2025-12-11",
+      "volume1_date": "2025-10-03",
       "new_author": false,
       "scores": {
-        "virality": 53.8,
-        "adaptation": 57.8,
-        "resale": 50.5
+        "virality": 56.6,
+        "adaptation": 58.8,
+        "resale": 51.0
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=74 / Reddit=43 / Trends=0",
+        "バズ: X=70 / Reddit=43 / Trends=29",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -428,23 +400,23 @@
       "sources_failed": []
     },
     {
-      "title": "黒髪清楚の冷酷美少女を助けたら、俺と二人きりの時だけデレるようになった件",
-      "title_en": "Kurokami Seiso no Reikoku Bishoujo wo Tasuketara, Ore to Futarikiri no Toki Dake Dereru You ni Natta Ken",
+      "title": "保知矢さんはあまりある",
+      "title_en": "Hochiya-san wa Amariaru",
       "author": null,
       "platform": "不明",
       "genre": "ラブコメ",
-      "volume1_date": "2025-10-03",
+      "volume1_date": "2025-12-11",
       "new_author": false,
       "scores": {
-        "virality": 52.2,
-        "adaptation": 57.3,
-        "resale": 50.3
+        "virality": 55.5,
+        "adaptation": 58.4,
+        "resale": 50.8
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=70 / Reddit=43 / Trends=0",
+        "バズ: X=74 / Reddit=43 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -464,15 +436,15 @@
       "volume1_date": "2025-07-22",
       "new_author": false,
       "scores": {
-        "virality": 53.5,
-        "adaptation": 57.6,
-        "resale": 50.3
+        "virality": 51.9,
+        "adaptation": 57.0,
+        "resale": 50.0
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=70 / Reddit=42 / Trends=11",
+        "バズ: X=70 / Reddit=42 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -492,19 +464,19 @@
       "volume1_date": "2025-09-17",
       "new_author": false,
       "scores": {
-        "virality": 54.8,
-        "adaptation": 57.7,
-        "resale": 50.0
+        "virality": 54.2,
+        "adaptation": 57.5,
+        "resale": 49.9
       },
-      "recommendation": "WATCH",
+      "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=70 / Reddit=40 / Trends=22",
+        "バズ: X=70 / Reddit=40 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
       ],
       "sources_used": [
         "AniList"
@@ -604,15 +576,15 @@
       "volume1_date": "2025-09-12",
       "new_author": false,
       "scores": {
-        "virality": 47.8,
-        "adaptation": 53.3,
-        "resale": 46.1
+        "virality": 46.1,
+        "adaptation": 52.7,
+        "resale": 45.8
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=63 / Reddit=27 / Trends=11",
+        "バズ: X=63 / Reddit=27 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -632,15 +604,15 @@
       "volume1_date": "2025-11-09",
       "new_author": false,
       "scores": {
-        "virality": 49.5,
-        "adaptation": 53.7,
-        "resale": 46.0
+        "virality": 46.9,
+        "adaptation": 52.7,
+        "resale": 45.6
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=66 / Reddit=26 / Trends=18",
+        "バズ: X=66 / Reddit=26 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -800,15 +772,15 @@
       "volume1_date": "2026-05-16",
       "new_author": false,
       "scores": {
-        "virality": 40.3,
-        "adaptation": 49.3,
-        "resale": 42.9
+        "virality": 41.9,
+        "adaptation": 49.9,
+        "resale": 43.2
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=53 / Reddit=18 / Trends=0",
+        "バズ: X=53 / Reddit=18 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -828,15 +800,15 @@
       "volume1_date": "2025-12-04",
       "new_author": false,
       "scores": {
-        "virality": 44.3,
-        "adaptation": 46.0,
-        "resale": 42.3
+        "virality": 42.7,
+        "adaptation": 45.5,
+        "resale": 42.0
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=62 / Reddit=24 / Trends=11",
+        "バズ: X=62 / Reddit=24 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 58（ギャグ）",
         "初版希少性: 45",
@@ -1637,6 +1609,35 @@
       "platform": "不明",
       "genre": "異世界",
       "volume1_date": "2025-12-20",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "魔力枯れのダークエルフ",
+      "title_en": "The Journey of a Dark Elf with Fading Powers",
+      "author": null,
+      "platform": "不明",
+      "genre": "異世界",
+      "volume1_date": "2025-08-22",
       "new_author": false,
       "scores": {
         "virality": 15.5,
@@ -11665,6 +11666,64 @@
       ]
     },
     {
+      "title": "朱天桃子は倒せない",
+      "title_en": "Shuten Momoko wa Taosenai",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2026-05-11",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "犬も歩けば姫に当たる",
+      "title_en": "Inu mo Arukeba Hime ni Ataru",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2026-02-27",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
       "title": "口に関するアンケート",
       "title_en": "A Questionnaire on the Mouth",
       "author": null,
@@ -12715,6 +12774,35 @@
       "platform": "不明",
       "genre": "サスペンス",
       "volume1_date": "2026-02-24",
+      "new_author": false,
+      "scores": {
+        "virality": 15.0,
+        "adaptation": 36.5,
+        "resale": 34.4
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 75（サスペンス）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "シない我らは絶滅しない",
+      "title_en": "Shinai Warera wa Zetsumetsu Shinai",
+      "author": null,
+      "platform": "不明",
+      "genre": "サスペンス",
+      "volume1_date": "2026-10-09",
       "new_author": false,
       "scores": {
         "virality": 15.0,
