@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08 18:45",
+  "generated_at": "2026-12-09 18:32",
   "title": "新連載マンガ せどり判定 デイリーレポート",
   "summary": null,
-  "count": 490,
+  "count": 494,
   "buy_count": 0,
   "disclaimer": "※ 本レポートのスコアは過去のヒット要因に基づく確率的な期待値であり、アニメ化・映画化・転売益を保証するものではありません。コミックスのせどり・投資は自己責任で行ってください。",
   "items": [
@@ -16,15 +16,15 @@
       "volume1_date": "2025-09-08",
       "new_author": false,
       "scores": {
-        "virality": 74.5,
-        "adaptation": 75.3,
-        "resale": 64.9
+        "virality": 75.7,
+        "adaptation": 75.8,
+        "resale": 65.1
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=94 / Reddit=87 / Trends=18",
+        "バズ: X=94 / Reddit=87 / Trends=26",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 95（ダークファンタジー）",
         "初版希少性: 45",
@@ -44,15 +44,15 @@
       "volume1_date": "2025-11-06",
       "new_author": false,
       "scores": {
-        "virality": 77.5,
-        "adaptation": 73.4,
-        "resale": 64.8
+        "virality": 76.9,
+        "adaptation": 73.2,
+        "resale": 64.7
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=93 / Reddit=92 / Trends=42",
+        "バズ: X=93 / Reddit=92 / Trends=39",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -72,15 +72,15 @@
       "volume1_date": "2025-04-20",
       "new_author": false,
       "scores": {
-        "virality": 74.3,
-        "adaptation": 70.6,
-        "resale": 61.8
+        "virality": 72.2,
+        "adaptation": 69.9,
+        "resale": 61.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=90 / Reddit=81 / Trends=46",
+        "バズ: X=90 / Reddit=81 / Trends=31",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -100,15 +100,15 @@
       "volume1_date": "2025-06-10",
       "new_author": false,
       "scores": {
-        "virality": 70.4,
-        "adaptation": 68.1,
-        "resale": 59.6
+        "virality": 69.5,
+        "adaptation": 67.8,
+        "resale": 59.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=83 / Reddit=73 / Trends=47",
+        "バズ: X=83 / Reddit=73 / Trends=41",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -128,17 +128,45 @@
       "volume1_date": "2025-10-23",
       "new_author": false,
       "scores": {
-        "virality": 66.1,
-        "adaptation": 65.1,
-        "resale": 57.9
+        "virality": 64.5,
+        "adaptation": 64.5,
+        "resale": 57.7
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=84 / Reddit=71 / Trends=22",
+        "バズ: X=84 / Reddit=71 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "ふたりバス",
+      "title_en": "Futari Bus",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-11-05",
+      "new_author": false,
+      "scores": {
+        "virality": 68.7,
+        "adaptation": 66.1,
+        "resale": 57.3
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=79 / Reddit=64 / Trends=59",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -156,15 +184,15 @@
       "volume1_date": "2025-03-25",
       "new_author": false,
       "scores": {
-        "virality": 65.4,
-        "adaptation": 65.5,
-        "resale": 57.5
+        "virality": 62.8,
+        "adaptation": 64.6,
+        "resale": 57.2
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=85 / Reddit=67 / Trends=18",
+        "バズ: X=85 / Reddit=67 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -184,43 +212,15 @@
       "volume1_date": "2025-05-30",
       "new_author": false,
       "scores": {
-        "virality": 63.9,
-        "adaptation": 64.5,
-        "resale": 56.7
+        "virality": 63.0,
+        "adaptation": 64.2,
+        "resale": 56.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=82 / Reddit=64 / Trends=18",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "ふたりバス",
-      "title_en": "Futari Bus",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-11-05",
-      "new_author": false,
-      "scores": {
-        "virality": 63.1,
-        "adaptation": 64.1,
-        "resale": 56.3
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=79 / Reddit=63 / Trends=22",
+        "バズ: X=82 / Reddit=64 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -240,15 +240,15 @@
       "volume1_date": "2025-12-06",
       "new_author": false,
       "scores": {
-        "virality": 65.1,
-        "adaptation": 64.3,
-        "resale": 55.9
+        "virality": 63.9,
+        "adaptation": 63.9,
+        "resale": 55.8
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=80 / Reddit=60 / Trends=37",
+        "バズ: X=80 / Reddit=60 / Trends=29",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -268,15 +268,15 @@
       "volume1_date": "2025-04-05",
       "new_author": false,
       "scores": {
-        "virality": 60.4,
-        "adaptation": 61.5,
-        "resale": 54.8
+        "virality": 58.7,
+        "adaptation": 60.9,
+        "resale": 54.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=79 / Reddit=61 / Trends=11",
+        "バズ: X=79 / Reddit=61 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
         "初版希少性: 45",
@@ -296,43 +296,15 @@
       "volume1_date": "2025-07-03",
       "new_author": false,
       "scores": {
-        "virality": 59.5,
-        "adaptation": 61.6,
-        "resale": 53.9
+        "virality": 60.6,
+        "adaptation": 61.9,
+        "resale": 54.1
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=78 / Reddit=55 / Trends=11",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "放課後、僕らは宇宙に惑う",
-      "title_en": "Houkago, Bokura wa Uchuu ni Madou",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-02-28",
-      "new_author": false,
-      "scores": {
-        "virality": 59.4,
-        "adaptation": 60.7,
-        "resale": 52.7
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=77 / Reddit=49 / Trends=22",
+        "バズ: X=79 / Reddit=55 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -372,23 +344,23 @@
       "sources_failed": []
     },
     {
-      "title": "保知矢さんはあまりある",
-      "title_en": "Hochiya-san wa Amariaru",
+      "title": "放課後、僕らは宇宙に惑う",
+      "title_en": "Houkago, Bokura wa Uchuu ni Madou",
       "author": null,
       "platform": "不明",
       "genre": "ラブコメ",
-      "volume1_date": "2025-12-11",
+      "volume1_date": "2025-02-28",
       "new_author": false,
       "scores": {
-        "virality": 53.9,
-        "adaptation": 57.9,
-        "resale": 50.5
+        "virality": 57.7,
+        "adaptation": 60.1,
+        "resale": 52.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=74 / Reddit=43 / Trends=0",
+        "バズ: X=77 / Reddit=49 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -408,17 +380,45 @@
       "volume1_date": "2025-09-17",
       "new_author": false,
       "scores": {
-        "virality": 55.7,
-        "adaptation": 58.1,
-        "resale": 50.2
+        "virality": 60.7,
+        "adaptation": 59.8,
+        "resale": 51.0
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=70 / Reddit=41 / Trends=26",
+        "バズ: X=71 / Reddit=41 / Trends=58",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "保知矢さんはあまりある",
+      "title_en": "Hochiya-san wa Amariaru",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-12-11",
+      "new_author": false,
+      "scores": {
+        "virality": 54.0,
+        "adaptation": 57.9,
+        "resale": 50.6
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=74 / Reddit=43 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -436,19 +436,47 @@
       "volume1_date": "2025-10-03",
       "new_author": false,
       "scores": {
-        "virality": 52.3,
-        "adaptation": 57.2,
-        "resale": 50.2
+        "virality": 54.0,
+        "adaptation": 57.8,
+        "resale": 50.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=71 / Reddit=43 / Trends=0",
+        "バズ: X=71 / Reddit=43 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "最強のレベル0 -解析スキルで完全無双-",
+      "title_en": "INFINITE DECRYPTION: THE STRONGEST LEVEL 0",
+      "author": null,
+      "platform": "不明",
+      "genre": "異世界",
+      "volume1_date": "2025-12-20",
+      "new_author": false,
+      "scores": {
+        "virality": 49.9,
+        "adaptation": 55.4,
+        "resale": 48.4
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=68 / Reddit=36 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
       ],
       "sources_used": [
         "AniList"
@@ -464,15 +492,15 @@
       "volume1_date": "2025-07-07",
       "new_author": false,
       "scores": {
-        "virality": 50.1,
-        "adaptation": 55.4,
-        "resale": 48.3
+        "virality": 48.4,
+        "adaptation": 54.8,
+        "resale": 48.0
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=65 / Reddit=36 / Trends=11",
+        "バズ: X=65 / Reddit=36 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -492,15 +520,15 @@
       "volume1_date": "2025-09-09",
       "new_author": false,
       "scores": {
-        "virality": 48.6,
-        "adaptation": 53.6,
-        "resale": 46.2
+        "virality": 47.0,
+        "adaptation": 53.1,
+        "resale": 46.0
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=65 / Reddit=27 / Trends=11",
+        "バズ: X=65 / Reddit=27 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -520,15 +548,15 @@
       "volume1_date": "2025-11-09",
       "new_author": false,
       "scores": {
-        "virality": 50.9,
-        "adaptation": 54.2,
-        "resale": 46.2
+        "virality": 49.7,
+        "adaptation": 53.7,
+        "resale": 46.0
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=66 / Reddit=26 / Trends=26",
+        "バズ: X=66 / Reddit=26 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -550,7 +578,7 @@
       "scores": {
         "virality": 46.2,
         "adaptation": 52.8,
-        "resale": 45.8
+        "resale": 45.9
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
@@ -624,34 +652,6 @@
       "sources_failed": []
     },
     {
-      "title": "モシュネプロジェクト",
-      "title_en": "Moshne Project",
-      "author": null,
-      "platform": "不明",
-      "genre": "ダークファンタジー",
-      "volume1_date": "2026-03-21",
-      "new_author": false,
-      "scores": {
-        "virality": 41.4,
-        "adaptation": 53.5,
-        "resale": 44.8
-      },
-      "recommendation": "SKIP",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=52 / Reddit=18 / Trends=0",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 95（ダークファンタジー）",
-        "初版希少性: 45",
-        "→ 現状の10倍転売妙味は低い。見送り推奨。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
       "title": "ギャル神官はリザレがダルい",
       "title_en": "Gal Shinkan wa Resurrection ga Darui",
       "author": null,
@@ -660,15 +660,15 @@
       "volume1_date": "2025-08-14",
       "new_author": false,
       "scores": {
-        "virality": 44.4,
+        "virality": 44.5,
         "adaptation": 51.6,
-        "resale": 44.7
+        "resale": 44.8
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=60 / Reddit=24 / Trends=0",
+        "バズ: X=61 / Reddit=24 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -744,7 +744,7 @@
       "volume1_date": "2026-05-16",
       "new_author": false,
       "scores": {
-        "virality": 40.6,
+        "virality": 40.7,
         "adaptation": 49.5,
         "resale": 43.0
       },
@@ -772,7 +772,7 @@
       "volume1_date": "2025-12-04",
       "new_author": false,
       "scores": {
-        "virality": 42.4,
+        "virality": 42.5,
         "adaptation": 45.0,
         "resale": 41.4
       },
@@ -790,6 +790,35 @@
         "AniList"
       ],
       "sources_failed": []
+    },
+    {
+      "title": "モシュネプロジェクト",
+      "title_en": "Moshne Project",
+      "author": null,
+      "platform": "不明",
+      "genre": "ダークファンタジー",
+      "volume1_date": "2026-03-21",
+      "new_author": false,
+      "scores": {
+        "virality": 17.0,
+        "adaptation": 42.2,
+        "resale": 37.0
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 95（ダークファンタジー）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
     },
     {
       "title": "きみは終末",
@@ -1175,6 +1204,35 @@
       "platform": "不明",
       "genre": "ダークファンタジー",
       "volume1_date": "2026-07-22",
+      "new_author": false,
+      "scores": {
+        "virality": 17.0,
+        "adaptation": 42.2,
+        "resale": 37.0
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 95（ダークファンタジー）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "魔界天領",
+      "title_en": "Makai Tenryou",
+      "author": null,
+      "platform": "不明",
+      "genre": "ダークファンタジー",
+      "volume1_date": "2026-12-09",
       "new_author": false,
       "scores": {
         "virality": 17.0,
@@ -1595,35 +1653,6 @@
         "バズ: X=0 / Reddit=0 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状の10倍転売妙味は低い。見送り推奨。"
-      ],
-      "sources_used": [],
-      "sources_failed": [
-        "AniList"
-      ]
-    },
-    {
-      "title": "最強のレベル0 -解析スキルで完全無双-",
-      "title_en": "INFINITE DECRYPTION: THE STRONGEST LEVEL 0",
-      "author": null,
-      "platform": "不明",
-      "genre": "異世界",
-      "volume1_date": "2025-12-20",
-      "new_author": false,
-      "scores": {
-        "virality": 15.5,
-        "adaptation": 37.9,
-        "resale": 35.1
-      },
-      "recommendation": "SKIP",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
-        "バズ: X=0 / Reddit=0 / Trends=0",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
         "→ 現状の10倍転売妙味は低い。見送り推奨。"
       ],
@@ -11977,6 +12006,93 @@
         "バズ: X=0 / Reddit=0 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "辺境騎士団のお料理係！～捨てられ幼女ですが、過保護な家族に拾われて美味しいごはんを作ります～",
+      "title_en": "Henkyou Kishidan no Oryourigakari!: Suterare Youjo desu ga, Kahogo na Kazoku ni Hirowarete Oishii Gohan wo Tsukurimasu",
+      "author": null,
+      "platform": "不明",
+      "genre": "異世界",
+      "volume1_date": "2025-07-25",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "君と桜の花束を",
+      "title_en": "Kimi to Sakura no Hanataba wo",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2026-01-06",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "『触れられると死ぬ』と言われた私、王子に触れたら最強の大聖女になりました。ところで殿下の愛が重い",
+      "title_en": "My Fatal Touch Didn’t Kill the Prince, So Now He’s Obsessed and I Became a Saintess?!",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-10-16",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状の10倍転売妙味は低い。見送り推奨。"
       ],
