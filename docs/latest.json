@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22 14:29",
+  "generated_at": "2026-12-23 13:43",
   "title": "新連載マンガ せどり判定 デイリーレポート",
   "summary": null,
-  "count": 524,
+  "count": 527,
   "buy_count": 0,
   "disclaimer": "※ 本レポートのスコアは過去のヒット要因に基づく確率的な期待値であり、アニメ化・映画化・転売益を保証するものではありません。コミックスのせどり・投資は自己責任で行ってください。",
   "items": [
@@ -18,7 +18,7 @@
       "scores": {
         "virality": 73.6,
         "adaptation": 75.1,
-        "resale": 64.9
+        "resale": 64.8
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
@@ -44,15 +44,15 @@
       "volume1_date": "2025-11-06",
       "new_author": false,
       "scores": {
-        "virality": 76.6,
-        "adaptation": 73.2,
-        "resale": 64.8
+        "virality": 75.2,
+        "adaptation": 72.7,
+        "resale": 64.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=93 / Reddit=92 / Trends=35",
+        "バズ: X=93 / Reddit=92 / Trends=26",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -72,15 +72,15 @@
       "volume1_date": "2025-04-20",
       "new_author": false,
       "scores": {
-        "virality": 70.4,
-        "adaptation": 69.3,
-        "resale": 61.3
+        "virality": 71.1,
+        "adaptation": 69.5,
+        "resale": 61.4
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=90 / Reddit=81 / Trends=18",
+        "バズ: X=90 / Reddit=81 / Trends=22",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -100,15 +100,15 @@
       "volume1_date": "2025-06-10",
       "new_author": false,
       "scores": {
-        "virality": 65.1,
-        "adaptation": 66.4,
-        "resale": 58.9
+        "virality": 69.5,
+        "adaptation": 67.9,
+        "resale": 59.6
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=83 / Reddit=74 / Trends=11",
+        "バズ: X=83 / Reddit=74 / Trends=40",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -128,15 +128,15 @@
       "volume1_date": "2025-10-23",
       "new_author": false,
       "scores": {
-        "virality": 66.8,
-        "adaptation": 65.3,
-        "resale": 58.1
+        "virality": 64.6,
+        "adaptation": 64.6,
+        "resale": 57.8
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=84 / Reddit=71 / Trends=26",
+        "バズ: X=84 / Reddit=71 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
         "初版希少性: 45",
@@ -176,6 +176,34 @@
       "sources_failed": []
     },
     {
+      "title": "ふたりバス",
+      "title_en": "Futari Bus",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-11-05",
+      "new_author": false,
+      "scores": {
+        "virality": 63.4,
+        "adaptation": 64.3,
+        "resale": 56.5
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=79 / Reddit=64 / Trends=22",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
       "title": "人生逆転 浮気され、えん罪を着せられた俺が、学園一の美少女に懐かれる",
       "title_en": "Jinsei Gyakuten: Uwakisare, Enzai wo Kiserareta Orega, Gakuenichi no Bishoujo ni Natsukareru",
       "author": null,
@@ -204,34 +232,6 @@
       "sources_failed": []
     },
     {
-      "title": "ふたりバス",
-      "title_en": "Futari Bus",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-11-05",
-      "new_author": false,
-      "scores": {
-        "virality": 61.7,
-        "adaptation": 63.6,
-        "resale": 56.2
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=79 / Reddit=64 / Trends=11",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
       "title": "転生ストリーマー",
       "title_en": "Streaming My Second Life",
       "author": null,
@@ -240,15 +240,15 @@
       "volume1_date": "2025-12-06",
       "new_author": false,
       "scores": {
-        "virality": 63.8,
-        "adaptation": 63.9,
-        "resale": 55.9
+        "virality": 63.3,
+        "adaptation": 63.8,
+        "resale": 55.8
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=81 / Reddit=61 / Trends=26",
+        "バズ: X=81 / Reddit=61 / Trends=22",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -268,15 +268,15 @@
       "volume1_date": "2025-04-05",
       "new_author": false,
       "scores": {
-        "virality": 60.5,
-        "adaptation": 61.6,
-        "resale": 54.9
+        "virality": 58.9,
+        "adaptation": 61.0,
+        "resale": 54.6
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=79 / Reddit=61 / Trends=11",
+        "バズ: X=79 / Reddit=61 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
         "初版希少性: 45",
@@ -296,15 +296,15 @@
       "volume1_date": "2025-07-03",
       "new_author": false,
       "scores": {
-        "virality": 59.6,
-        "adaptation": 61.6,
-        "resale": 53.9
+        "virality": 60.6,
+        "adaptation": 61.9,
+        "resale": 54.1
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=79 / Reddit=55 / Trends=11",
+        "バズ: X=79 / Reddit=55 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -324,15 +324,15 @@
       "volume1_date": "2025-08-21",
       "new_author": false,
       "scores": {
-        "virality": 59.6,
-        "adaptation": 61.1,
-        "resale": 53.3
+        "virality": 57.9,
+        "adaptation": 60.5,
+        "resale": 53.0
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=76 / Reddit=52 / Trends=22",
+        "バズ: X=76 / Reddit=52 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -352,15 +352,15 @@
       "volume1_date": "2025-02-28",
       "new_author": false,
       "scores": {
-        "virality": 58.8,
-        "adaptation": 60.5,
-        "resale": 52.7
+        "virality": 57.8,
+        "adaptation": 60.2,
+        "resale": 52.6
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=77 / Reddit=50 / Trends=18",
+        "バズ: X=77 / Reddit=50 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -400,25 +400,25 @@
       "sources_failed": []
     },
     {
-      "title": "僕の心のヤバイやつ ラブコメディが ︀︀始まらない",
-      "title_en": "The Dangers in My Heart: The Romantic Comedy Won’t Start",
+      "title": "初代様の帰還～史上最強が1000年後の子孫に転生する～",
+      "title_en": "Shodai-sama no Kikan: Shijou Saikyou ga 1000-nengo no Shison ni Tensei Suru",
       "author": null,
       "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-07-22",
+      "genre": "異世界",
+      "volume1_date": "2025-09-17",
       "new_author": false,
       "scores": {
-        "virality": 57.5,
-        "adaptation": 59.0,
-        "resale": 50.9
+        "virality": 56.3,
+        "adaptation": 58.5,
+        "resale": 50.6
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=70 / Reddit=42 / Trends=37",
+        "バズ: X=71 / Reddit=42 / Trends=26",
         "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
+        "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -428,25 +428,25 @@
       "sources_failed": []
     },
     {
-      "title": "初代様の帰還～史上最強が1000年後の子孫に転生する～",
-      "title_en": "Shodai-sama no Kikan: Shijou Saikyou ga 1000-nengo no Shison ni Tensei Suru",
+      "title": "僕の心のヤバイやつ ラブコメディが ︀︀始まらない",
+      "title_en": "The Dangers in My Heart: The Romantic Comedy Won’t Start",
       "author": null,
       "platform": "不明",
-      "genre": "異世界",
-      "volume1_date": "2025-09-17",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-07-22",
       "new_author": false,
       "scores": {
-        "virality": 54.1,
-        "adaptation": 57.7,
-        "resale": 50.2
+        "virality": 55.3,
+        "adaptation": 58.2,
+        "resale": 50.5
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=71 / Reddit=42 / Trends=11",
+        "バズ: X=70 / Reddit=42 / Trends=22",
         "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（異世界）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -484,34 +484,6 @@
       "sources_failed": []
     },
     {
-      "title": "最強のレベル0 -解析スキルで完全無双-",
-      "title_en": "INFINITE DECRYPTION: THE STRONGEST LEVEL 0",
-      "author": null,
-      "platform": "不明",
-      "genre": "異世界",
-      "volume1_date": "2025-12-20",
-      "new_author": false,
-      "scores": {
-        "virality": 51.8,
-        "adaptation": 56.1,
-        "resale": 48.7
-      },
-      "recommendation": "SKIP",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=68 / Reddit=36 / Trends=11",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（異世界）",
-        "初版希少性: 45",
-        "→ 現状の10倍転売妙味は低い。見送り推奨。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
       "title": "大崎さんと小森さん",
       "title_en": "Oosaki-san to Komori-san",
       "author": null,
@@ -529,34 +501,6 @@
       "confidence": "low",
       "rationale": [
         "バズ: X=65 / Reddit=36 / Trends=0",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状の10倍転売妙味は低い。見送り推奨。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "雨森潤奈は湿度が高い",
-      "title_en": "Amamori Junna wa Shitsudo ga Takai",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2026-05-21",
-      "new_author": false,
-      "scores": {
-        "virality": 48.5,
-        "adaptation": 54.4,
-        "resale": 47.4
-      },
-      "recommendation": "SKIP",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=66 / Reddit=33 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -613,6 +557,34 @@
       "confidence": "low",
       "rationale": [
         "バズ: X=63 / Reddit=27 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "雨森潤奈は湿度が高い",
+      "title_en": "Amamori Junna wa Shitsudo ga Takai",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2026-05-21",
+      "new_author": false,
+      "scores": {
+        "virality": 41.5,
+        "adaptation": 51.6,
+        "resale": 45.7
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=50 / Reddit=30 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -688,15 +660,15 @@
       "volume1_date": "2025-08-14",
       "new_author": false,
       "scores": {
-        "virality": 44.7,
-        "adaptation": 51.7,
-        "resale": 44.8
+        "virality": 46.4,
+        "adaptation": 52.3,
+        "resale": 45.1
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=61 / Reddit=24 / Trends=0",
+        "バズ: X=61 / Reddit=24 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -1709,6 +1681,35 @@
         "バズ: X=0 / Reddit=0 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 85（アクション）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "最強のレベル0 -解析スキルで完全無双-",
+      "title_en": "INFINITE DECRYPTION: THE STRONGEST LEVEL 0",
+      "author": null,
+      "platform": "不明",
+      "genre": "異世界",
+      "volume1_date": "2025-12-20",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
         "→ 現状の10倍転売妙味は低い。見送り推奨。"
       ],
@@ -12889,6 +12890,93 @@
       "platform": "不明",
       "genre": "ラブコメ",
       "volume1_date": "2025-07-30",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "処刑フラグの悪役貴族に転生したが、死にたくないので闇魔法を極めてヒロインたちを救います",
+      "title_en": "Shokei Flag no Akuyaku Kizoku ni Tensei Shita ga, Shinitakunai node Yami Mahou wo Kiwamete Heroine-tachi wo Sukuimasu",
+      "author": null,
+      "platform": "不明",
+      "genre": "異世界",
+      "volume1_date": "2026-04-13",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "神引きのモナーク",
+      "title_en": "Kamibiki no Monarch",
+      "author": null,
+      "platform": "不明",
+      "genre": "異世界",
+      "volume1_date": "2026-04-28",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "いつか復讐するその為に",
+      "title_en": "Itsuka Fukushuu Suru Sono Tame ni",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-07-21",
       "new_author": false,
       "scores": {
         "virality": 15.5,
