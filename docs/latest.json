@@ -1,40 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 13:34",
+  "generated_at": "2026-12-26 13:32",
   "title": "新連載マンガ せどり判定 デイリーレポート",
   "summary": null,
-  "count": 534,
+  "count": 535,
   "buy_count": 0,
   "disclaimer": "※ 本レポートのスコアは過去のヒット要因に基づく確率的な期待値であり、アニメ化・映画化・転売益を保証するものではありません。コミックスのせどり・投資は自己責任で行ってください。",
   "items": [
-    {
-      "title": "灰宮先輩は怖くてかわいい",
-      "title_en": "Haimiya Is Scary Cute",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-11-06",
-      "new_author": false,
-      "scores": {
-        "virality": 76.6,
-        "adaptation": 73.2,
-        "resale": 64.8
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=93 / Reddit=92 / Trends=35",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
     {
       "title": "呪術廻戦≡",
       "title_en": "Jujutsu Kaisen Modulo",
@@ -46,7 +18,7 @@
       "scores": {
         "virality": 73.6,
         "adaptation": 75.1,
-        "resale": 64.8
+        "resale": 64.9
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
@@ -64,6 +36,34 @@
       "sources_failed": []
     },
     {
+      "title": "灰宮先輩は怖くてかわいい",
+      "title_en": "Haimiya Is Scary Cute",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-11-06",
+      "new_author": false,
+      "scores": {
+        "virality": 76.4,
+        "adaptation": 73.1,
+        "resale": 64.7
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=93 / Reddit=92 / Trends=33",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
       "title": "おそらくカノジョは俺の兄貴を狙ってる",
       "title_en": "Osoraku Kanojo wa Ore no Aniki wo Neratteru",
       "author": null,
@@ -72,15 +72,15 @@
       "volume1_date": "2025-04-20",
       "new_author": false,
       "scores": {
-        "virality": 72.1,
-        "adaptation": 69.9,
-        "resale": 61.6
+        "virality": 77.2,
+        "adaptation": 71.7,
+        "resale": 62.4
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=90 / Reddit=81 / Trends=29",
+        "バズ: X=90 / Reddit=81 / Trends=63",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -100,15 +100,43 @@
       "volume1_date": "2025-06-10",
       "new_author": false,
       "scores": {
-        "virality": 68.2,
-        "adaptation": 67.4,
-        "resale": 59.4
+        "virality": 67.4,
+        "adaptation": 67.1,
+        "resale": 59.2
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=83 / Reddit=74 / Trends=31",
+        "バズ: X=83 / Reddit=74 / Trends=26",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "アンタと幼なじみってだけでもイヤなのに！～絶交から始まるS級美少女との学園成り上がり生活～",
+      "title_en": "Anta to Osananajimitte dake demo Iyananoni!: Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-03-25",
+      "new_author": false,
+      "scores": {
+        "virality": 69.6,
+        "adaptation": 66.9,
+        "resale": 58.2
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=85 / Reddit=67 / Trends=45",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -128,45 +156,17 @@
       "volume1_date": "2025-10-23",
       "new_author": false,
       "scores": {
-        "virality": 68.9,
-        "adaptation": 66.1,
-        "resale": 58.4
+        "virality": 65.6,
+        "adaptation": 64.9,
+        "resale": 57.9
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=84 / Reddit=71 / Trends=40",
+        "バズ: X=84 / Reddit=71 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "アンタと幼なじみってだけでもイヤなのに！～絶交から始まるS級美少女との学園成り上がり生活～",
-      "title_en": "Anta to Osananajimitte dake demo Iyananoni!: Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-03-25",
-      "new_author": false,
-      "scores": {
-        "virality": 62.9,
-        "adaptation": 64.6,
-        "resale": 57.1
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=85 / Reddit=67 / Trends=0",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
       ],
@@ -184,15 +184,15 @@
       "volume1_date": "2025-05-30",
       "new_author": false,
       "scores": {
-        "virality": 61.6,
-        "adaptation": 63.8,
-        "resale": 56.4
+        "virality": 63.3,
+        "adaptation": 64.3,
+        "resale": 56.7
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=83 / Reddit=65 / Trends=0",
+        "バズ: X=83 / Reddit=65 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -240,15 +240,15 @@
       "volume1_date": "2025-12-06",
       "new_author": false,
       "scores": {
-        "virality": 60.0,
-        "adaptation": 62.6,
-        "resale": 55.3
+        "virality": 63.3,
+        "adaptation": 63.8,
+        "resale": 55.8
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=81 / Reddit=61 / Trends=0",
+        "バズ: X=81 / Reddit=61 / Trends=22",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -268,15 +268,15 @@
       "volume1_date": "2025-04-05",
       "new_author": false,
       "scores": {
-        "virality": 58.9,
-        "adaptation": 61.0,
-        "resale": 54.6
+        "virality": 62.2,
+        "adaptation": 62.2,
+        "resale": 55.1
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=79 / Reddit=61 / Trends=0",
+        "バズ: X=79 / Reddit=61 / Trends=22",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 75（サスペンス）",
         "初版希少性: 45",
@@ -316,23 +316,23 @@
       "sources_failed": []
     },
     {
-      "title": "負けヒロインを勝たせたい!!",
-      "title_en": "Make Heroine wo Katasetai!!",
+      "title": "放課後、僕らは宇宙に惑う",
+      "title_en": "Houkago, Bokura wa Uchuu ni Madou",
       "author": null,
       "platform": "不明",
       "genre": "ラブコメ",
-      "volume1_date": "2025-08-21",
+      "volume1_date": "2025-02-28",
       "new_author": false,
       "scores": {
-        "virality": 58.9,
-        "adaptation": 60.9,
-        "resale": 53.2
+        "virality": 60.1,
+        "adaptation": 61.0,
+        "resale": 52.9
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=76 / Reddit=52 / Trends=18",
+        "バズ: X=77 / Reddit=50 / Trends=26",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -344,23 +344,23 @@
       "sources_failed": []
     },
     {
-      "title": "放課後、僕らは宇宙に惑う",
-      "title_en": "Houkago, Bokura wa Uchuu ni Madou",
+      "title": "負けヒロインを勝たせたい!!",
+      "title_en": "Make Heroine wo Katasetai!!",
       "author": null,
       "platform": "不明",
       "genre": "ラブコメ",
-      "volume1_date": "2025-02-28",
+      "volume1_date": "2025-08-21",
       "new_author": false,
       "scores": {
-        "virality": 57.8,
-        "adaptation": 60.2,
-        "resale": 52.6
+        "virality": 56.3,
+        "adaptation": 60.0,
+        "resale": 52.7
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=77 / Reddit=50 / Trends=11",
+        "バズ: X=76 / Reddit=52 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -380,15 +380,43 @@
       "volume1_date": "2025-12-11",
       "new_author": false,
       "scores": {
-        "virality": 55.9,
-        "adaptation": 58.6,
-        "resale": 51.0
+        "virality": 54.3,
+        "adaptation": 58.1,
+        "resale": 50.7
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=75 / Reddit=44 / Trends=11",
+        "バズ: X=75 / Reddit=44 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
+        "初版希少性: 45",
+        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
+      ],
+      "sources_used": [
+        "AniList"
+      ],
+      "sources_failed": []
+    },
+    {
+      "title": "僕の心のヤバイやつ ラブコメディが ︀︀始まらない",
+      "title_en": "The Dangers in My Heart: The Romantic Comedy Won’t Start",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2025-07-22",
+      "new_author": false,
+      "scores": {
+        "virality": 53.7,
+        "adaptation": 57.6,
+        "resale": 50.3
+      },
+      "recommendation": "WATCH",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "バズ: X=70 / Reddit=42 / Trends=11",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -408,15 +436,15 @@
       "volume1_date": "2025-09-17",
       "new_author": false,
       "scores": {
-        "virality": 54.2,
-        "adaptation": 57.8,
-        "resale": 50.4
+        "virality": 52.5,
+        "adaptation": 57.2,
+        "resale": 50.1
       },
       "recommendation": "WATCH",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=71 / Reddit=42 / Trends=11",
+        "バズ: X=71 / Reddit=42 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -445,34 +473,6 @@
       "confidence": "low",
       "rationale": [
         "バズ: X=71 / Reddit=42 / Trends=0",
-        "編集部プッシュ(媒体): 50（不明）",
-        "ジャンル追い風: 80（ラブコメ）",
-        "初版希少性: 45",
-        "→ 現状はウォッチ。アニメ化発表等のカタリスト待ち。"
-      ],
-      "sources_used": [
-        "AniList"
-      ],
-      "sources_failed": []
-    },
-    {
-      "title": "僕の心のヤバイやつ ラブコメディが ︀︀始まらない",
-      "title_en": "The Dangers in My Heart: The Romantic Comedy Won’t Start",
-      "author": null,
-      "platform": "不明",
-      "genre": "ラブコメ",
-      "volume1_date": "2025-07-22",
-      "new_author": false,
-      "scores": {
-        "virality": 52.0,
-        "adaptation": 57.0,
-        "resale": 50.0
-      },
-      "recommendation": "WATCH",
-      "buy_quantity": 0,
-      "confidence": "low",
-      "rationale": [
-        "バズ: X=70 / Reddit=42 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -612,7 +612,7 @@
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=66 / Reddit=26 / Trends=0",
+        "バズ: X=67 / Reddit=26 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
         "初版希少性: 45",
@@ -632,15 +632,15 @@
       "volume1_date": "2026-04-17",
       "new_author": false,
       "scores": {
-        "virality": 46.3,
-        "adaptation": 52.5,
-        "resale": 45.5
+        "virality": 44.7,
+        "adaptation": 52.0,
+        "resale": 45.2
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=60 / Reddit=26 / Trends=11",
+        "バズ: X=60 / Reddit=26 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -660,15 +660,15 @@
       "volume1_date": "2025-08-14",
       "new_author": false,
       "scores": {
-        "virality": 47.5,
-        "adaptation": 52.7,
-        "resale": 45.2
+        "virality": 44.9,
+        "adaptation": 51.7,
+        "resale": 44.8
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=62 / Reddit=24 / Trends=18",
+        "バズ: X=62 / Reddit=24 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
@@ -800,15 +800,15 @@
       "volume1_date": "2025-12-04",
       "new_author": false,
       "scores": {
-        "virality": 44.4,
-        "adaptation": 45.7,
-        "resale": 41.7
+        "virality": 45.9,
+        "adaptation": 46.6,
+        "resale": 42.5
       },
       "recommendation": "SKIP",
       "buy_quantity": 0,
       "confidence": "low",
       "rationale": [
-        "バズ: X=63 / Reddit=21 / Trends=11",
+        "バズ: X=63 / Reddit=24 / Trends=18",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 58（ギャグ）",
         "初版希少性: 45",
@@ -13136,6 +13136,35 @@
         "バズ: X=0 / Reddit=0 / Trends=0",
         "編集部プッシュ(媒体): 50（不明）",
         "ジャンル追い風: 80（異世界）",
+        "初版希少性: 45",
+        "→ 現状の10倍転売妙味は低い。見送り推奨。"
+      ],
+      "sources_used": [],
+      "sources_failed": [
+        "AniList"
+      ]
+    },
+    {
+      "title": "ゆあさんは(カッコ)可愛い",
+      "title_en": "Yua-san wa Kakko Kawaii",
+      "author": null,
+      "platform": "不明",
+      "genre": "ラブコメ",
+      "volume1_date": "2026-12-25",
+      "new_author": false,
+      "scores": {
+        "virality": 15.5,
+        "adaptation": 37.9,
+        "resale": 35.1
+      },
+      "recommendation": "SKIP",
+      "buy_quantity": 0,
+      "confidence": "low",
+      "rationale": [
+        "⚠️ 取得できなかったデータ源: AniList（その分スコアの信頼度は低下しています）",
+        "バズ: X=0 / Reddit=0 / Trends=0",
+        "編集部プッシュ(媒体): 50（不明）",
+        "ジャンル追い風: 80（ラブコメ）",
         "初版希少性: 45",
         "→ 現状の10倍転売妙味は低い。見送り推奨。"
       ],
